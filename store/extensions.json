@@ -1,7 +1,7 @@
 {
   "_설명": "확장모듈 스토어 목록. publish_store.py가 자동으로 만든다. 직접 고치지 말 것.",
   "store_version": 1,
-  "updated": "2026-11-26 23:37:23",
+  "updated": "2026-12-10 21:15:40",
   "base_url": "https://raw.githubusercontent.com/sunny04777-alt/streamberry-releases/main/store/",
   "extensions": [
     {
@@ -192,6 +192,25 @@
       "file": "pizza-delivery-1.0.zip",
       "sha256": "41603c4c497a5b32189afc69fee82d9c7f5186162446bb5a03985788f261f0d0",
       "size": 9573651
+    },
+    {
+      "id": "sweet-potato",
+      "name": "앗 뜨거! 군고구마",
+      "icon": "🍠",
+      "version": "1.0.1",
+      "description": "정한 후원(또는 부스트)이 들어오면 집게로 장작불에서 군고구마를 꺼내 확률대로 리워드를 뽑습니다.",
+      "author": "유론 (@yuron)",
+      "permissions": [
+        "donation",
+        "boost"
+      ],
+      "file": "sweet-potato-1.0.1.zip",
+      "sha256": "02e633a32bfa3b703f4d45f40dd80b8f538548f3657d358ef4883b9e7cf8546b",
+      "size": 26870,
+      "lock": {
+        "sha256": "d2cf9aa6dcf7c2aea17ea6bfbdd6d8981d93d1404d2a0d62ba56b427ce9404eb",
+        "hint": "제페토 유론 (@yuron) 님이 알려준 쿠폰 번호를 입력해주세요!"
+      }
     }
   ]
 }
